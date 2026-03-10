@@ -1,0 +1,192 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1.5rem;
+}
+
+.metronome-card {
+  width: min(520px, 100%);
+  background: rgba(8, 13, 26, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 28px;
+  padding: 2.25rem;
+  box-shadow: 0 40px 80px rgba(5, 6, 10, 0.6);
+}
+
+.tempo-label {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  font-size: 0.9rem;
+  color: rgba(235, 238, 255, 0.75);
+  margin-bottom: 1.5rem;
+}
+
+.tempo-select-field {
+  margin-bottom: 1.5rem;
+}
+
+.range {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.range-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: rgba(239, 243, 255, 0.6);
+}
+
+.range input[type='range'] {
+  width: 100%;
+  accent-color: #7795ff;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.signature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.input-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-size: 0.85rem;
+  color: rgba(230, 235, 255, 0.7);
+}
+
+.input-field input {
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.05);
+  padding: 0.65rem 0.85rem;
+  color: #fff;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.input-field select {
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.05);
+  padding: 0.65rem 0.85rem;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.input-field input:focus {
+  outline: 2px solid #748eff;
+  border-color: transparent;
+}
+
+.input-field select:focus {
+  outline: 2px solid #748eff;
+  border-color: transparent;
+}
+
+.input-field select option {
+  color: #111521;
+}
+
+.input-field input:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.accent-field__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.accent-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.accent-toggle input {
+  accent-color: #748eff;
+}
+
+.meter {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(46px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.meter__beat {
+  height: 120px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 0.6rem;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 600;
+  transition: background 180ms ease, color 180ms ease, border 180ms ease,
+    transform 140ms ease;
+}
+
+.meter__beat--accent {
+  border-color: rgba(156, 178, 255, 0.7);
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.meter__beat--active {
+  background: linear-gradient(135deg, #7d9aff, #a6b4ff);
+  color: #111521;
+  border-color: transparent;
+  box-shadow: 0 12px 30px rgba(109, 132, 255, 0.35);
+}
+
+button {
+  flex: 0 0 auto;
+  padding: 0.85rem 1.5rem;
+  border-radius: 999px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 150ms ease, box-shadow 150ms ease,
+    background 150ms ease;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.primary {
+  background: linear-gradient(135deg, #6a7bff, #9b6bff);
+  color: #fff;
+  box-shadow: 0 10px 30px rgba(101, 110, 255, 0.45);
+}
+
+.secondary {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: rgba(255, 255, 255, 0.9);
+}

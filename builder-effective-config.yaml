@@ -1,0 +1,12 @@
+directories:
+  output: .
+  buildResources: build
+appId: com.sauli.metronome
+productName: Metronome
+win:
+  target: portable
+files:
+  - filter:
+      - dist/**
+      - dist-electron/**
+electronVersion: 39.2.3
